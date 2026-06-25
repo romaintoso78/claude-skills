@@ -4,6 +4,8 @@ Bibliothèque perso pour Claude Code : **skills**, **agents** et **commandes**, 
 audit de sécurité et revue de code.
 Sources : Anthropic officiel, Trail of Bits, jthack, et [ECC](https://github.com/affaan-m/ecc) (MIT).
 
+> 📖 **[GUIDE.md](GUIDE.md) — mode d'emploi complet** : comment utiliser skills/agents/commands, le workflow d'audit étape par étape, et des prompts prêts à l'emploi. À lire par toi **et** par ton Claude Code.
+
 ## Installation rapide (recommandé)
 
 ```bash
